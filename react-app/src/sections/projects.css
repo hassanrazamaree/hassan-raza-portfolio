@@ -9,7 +9,7 @@
 
   position: relative;
   overflow: hidden;
-  padding: clamp(48px, 6vw, 76px) 0;
+  padding: clamp(36px, 4.5vw, 56px) 0;
   background:
     radial-gradient(1100px 520px at 85% -10%, rgba(217, 70, 239, 0.16), transparent 60%),
     radial-gradient(900px 520px at -10% 30%, rgba(124, 58, 237, 0.18), transparent 60%),

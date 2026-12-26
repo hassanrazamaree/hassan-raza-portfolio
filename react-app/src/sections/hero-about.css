@@ -551,43 +551,11 @@
   animation-delay: -4s;
 }
 
-.ha-scroll-cue {
-  position: absolute;
-  left: clamp(20px, 5vw, 72px);
-  bottom: 30px;
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  font-size: 0.85rem;
-  color: var(--ha-faint);
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.ha-scroll-cue:hover {
-  color: #fff;
-}
-
-.ha-scroll-line {
-  position: relative;
-  width: 52px;
-  height: 1px;
-  overflow: hidden;
-  background: rgba(216, 180, 254, 0.28);
-}
-
-.ha-scroll-line::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, transparent, var(--ha-pink));
-  animation: ha-scroll-slide 2.2s ease-in-out infinite;
-}
 
 /* ---------- about ---------- */
 
 .ha-about {
-  padding: clamp(52px, 7vw, 80px) clamp(20px, 4vw, 56px);
+  padding: clamp(36px, 4.5vw, 56px) clamp(20px, 4vw, 56px);
 }
 
 .ha-about-inner {
@@ -906,10 +874,6 @@
 
   .ha-about-layout {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .ha-scroll-cue {
-    display: none;
   }
 }
 

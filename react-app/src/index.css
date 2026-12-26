@@ -41,7 +41,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--nav-h) + 16px);
+  scroll-padding-top: var(--nav-h);
 }
 
 body {
@@ -77,7 +77,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.08; letter-spa
 /* ---------- Layout ---------- */
 .container { width: min(var(--max), 100% - 40px); margin-inline: auto; }
 
-.section { position: relative; padding: clamp(48px, 6vw, 76px) 0; }
+.section { position: relative; padding: clamp(36px, 4.5vw, 56px) 0; }
 
 .section-head { max-width: 720px; margin-bottom: clamp(24px, 3.5vw, 38px); }
 .section-head.center { margin-inline: auto; text-align: center; }

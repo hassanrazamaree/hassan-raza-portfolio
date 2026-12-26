@@ -135,11 +135,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-
-      <a className="ha-scroll-cue" href="#about" aria-label="Scroll to About section">
-        <span>Scroll to explore</span>
-        <span className="ha-scroll-line" aria-hidden="true" />
-      </a>
     </section>
   );
 }
