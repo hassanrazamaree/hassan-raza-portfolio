@@ -233,11 +233,11 @@
 /* ---------- hero layout ---------- */
 
 .ha-hero {
-  min-height: 100svh;
+  min-height: auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(84px, 9vh, 104px) clamp(20px, 4vw, 56px) 52px;
+  padding: clamp(78px, 8vh, 92px) clamp(20px, 4vw, 56px) 40px;
 }
 
 .ha-hero-inner {
@@ -259,7 +259,7 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin: 0 0 30px;
+  margin: 0 0 18px;
   padding: 9px 18px;
   border-radius: 999px;
   background: var(--ha-glass);
@@ -281,8 +281,8 @@
 }
 
 .ha-eyebrow {
-  margin: 0 0 18px;
-  font-size: 0.8rem;
+  margin: 0 0 10px;
+  font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.32em;
   text-transform: uppercase;
@@ -292,7 +292,7 @@
 .ha-hero-title {
   margin: 0;
   font-family: var(--ha-display);
-  font-size: clamp(3rem, 7vw, 5.6rem);
+  font-size: clamp(2.4rem, 5.2vw, 4.1rem);
   font-weight: 800;
   line-height: 0.92;
   letter-spacing: -0.02em;
@@ -320,9 +320,9 @@
 }
 
 .ha-hero-tagline {
-  margin: 30px 0 0;
+  margin: 18px 0 0;
   font-family: var(--ha-display);
-  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  font-size: clamp(1.25rem, 2.4vw, 1.85rem);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.015em;
@@ -341,10 +341,10 @@
 }
 
 .ha-hero-sub {
-  margin: 20px 0 0;
+  margin: 13px 0 0;
   max-width: 560px;
   font-size: clamp(1rem, 1.4vw, 1.13rem);
-  line-height: 1.75;
+  line-height: 1.6;
   color: var(--ha-muted);
 }
 
@@ -352,7 +352,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin: 28px 0 0;
+  margin: 18px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -380,7 +380,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  margin-top: 36px;
+  margin-top: 24px;
 }
 
 .ha-hero-contact {
@@ -388,8 +388,8 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 14px;
-  margin-top: 30px;
-  font-size: 0.93rem;
+  margin-top: 18px;
+  font-size: 0.9rem;
   color: var(--ha-faint);
 }
 
@@ -414,7 +414,7 @@
 .ha-hero-visual {
   position: relative;
   justify-self: center;
-  width: min(440px, 100%);
+  width: min(330px, 100%);
 }
 
 .ha-photo-arch {
@@ -494,7 +494,7 @@
   display: flex;
   align-items: center;
   gap: 13px;
-  padding: 15px 19px;
+  padding: 11px 15px;
   border-radius: 18px;
   background: rgba(20, 10, 48, 0.58);
   border: 1px solid var(--ha-border);
@@ -887,8 +887,8 @@
 @media (max-width: 860px) {
   .ha-hero {
     min-height: auto;
-    padding-top: 104px;
-    padding-bottom: 48px;
+    padding-top: 84px;
+    padding-bottom: 36px;
   }
 
   .ha-hero-inner {
@@ -896,7 +896,7 @@
   }
 
   .ha-hero-visual {
-    width: min(400px, 92%);
+    width: min(280px, 86%);
     margin-top: 14px;
   }
 
@@ -915,7 +915,7 @@
 
 @media (max-width: 560px) {
   .ha-hero-title {
-    font-size: clamp(2.6rem, 14vw, 3.8rem);
+    font-size: clamp(2.2rem, 12vw, 3rem);
   }
 
   .ha-eyebrow {
