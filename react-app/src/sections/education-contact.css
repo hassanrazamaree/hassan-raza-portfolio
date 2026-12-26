@@ -25,7 +25,7 @@
 .ec-section {
   position: relative;
   overflow: hidden;
-  padding: clamp(72px, 10vw, 120px) 0;
+  padding: clamp(48px, 6vw, 76px) 0;
   background:
     radial-gradient(900px 480px at 85% -10%, rgba(168, 85, 247, 0.16), transparent 60%),
     radial-gradient(800px 460px at -10% 110%, rgba(236, 72, 153, 0.1), transparent 60%),
@@ -72,7 +72,7 @@
 }
 
 /* ---------- headings ---------- */
-.ec-head { max-width: 680px; margin-bottom: clamp(40px, 6vw, 64px); }
+.ec-head { max-width: 680px; margin-bottom: clamp(26px, 4vw, 42px); }
 
 .ec-eyebrow {
   display: inline-flex;
@@ -95,7 +95,7 @@
 
 .ec-title {
   margin: 0 0 16px;
-  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  font-size: clamp(1.7rem, 3.6vw, 2.4rem);
   line-height: 1.08;
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -168,7 +168,7 @@
 /* ---------- glass cards ---------- */
 .ec-card {
   position: relative;
-  padding: 26px 26px 24px;
+  padding: 20px 20px 18px;
   border-radius: var(--ec-radius);
   background: var(--ec-glass);
   border: 1px solid var(--ec-border);
@@ -347,7 +347,7 @@
   position: relative;
   overflow: hidden;
   text-align: center;
-  padding: clamp(44px, 7vw, 76px) clamp(22px, 6vw, 72px);
+  padding: clamp(32px, 5vw, 52px) clamp(20px, 4vw, 52px);
   border-radius: 30px;
   background:
     radial-gradient(640px 320px at 50% -12%, rgba(217, 70, 239, 0.24), transparent 65%),
@@ -371,7 +371,7 @@
 .ec-contact-title {
   margin: 0 auto 18px;
   max-width: 760px;
-  font-size: clamp(2.2rem, 5.6vw, 3.9rem);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
   line-height: 1.06;
   font-weight: 850;
   letter-spacing: -0.025em;

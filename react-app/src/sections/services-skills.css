@@ -24,7 +24,7 @@
   overflow: hidden;
   background: var(--ss-bg);
   color: var(--ss-text);
-  padding: clamp(72px, 10vw, 120px) 0;
+  padding: clamp(48px, 6vw, 76px) 0;
   font-family: inherit;
 }
 
@@ -60,7 +60,7 @@
 
 .ss-head {
   max-width: 640px;
-  margin-bottom: clamp(40px, 6vw, 60px);
+  margin-bottom: clamp(26px, 4vw, 42px);
 }
 
 .ss-eyebrow {
@@ -82,7 +82,7 @@
 
 .ss-title {
   margin: 0 0 16px;
-  font-size: clamp(2rem, 4.6vw, 3.1rem);
+  font-size: clamp(1.7rem, 3.6vw, 2.4rem);
   font-weight: 800;
   line-height: 1.12;
   letter-spacing: -0.02em;
@@ -128,7 +128,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  padding: 30px 26px 26px;
+  padding: 22px 20px 19px;
   border-radius: var(--ss-radius);
   background: var(--ss-glass);
   border: 1px solid var(--ss-border);
@@ -290,7 +290,7 @@
   display: flex;
   align-items: center;
   gap: 18px;
-  padding: 22px 24px;
+  padding: 17px 19px;
   border-radius: 18px;
   background: var(--ss-glass);
   border: 1px solid var(--ss-border);
@@ -375,7 +375,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 16px 20px;
-  padding: 22px 24px;
+  padding: 17px 19px;
   border-radius: 18px;
   background: linear-gradient(120deg, rgba(124, 58, 237, 0.14), rgba(236, 72, 153, 0.1));
   border: 1px solid var(--ss-border);
@@ -441,7 +441,7 @@
     grid-template-columns: 1fr;
   }
   .ss-card {
-    padding: 26px 22px 22px;
+    padding: 20px 18px 18px;
   }
   .ss-skill {
     padding: 18px;

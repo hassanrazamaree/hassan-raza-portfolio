@@ -20,7 +20,8 @@ const PROJECTS = [
     description:
       "Cinematic Iron Man style AI assistant with a Three.js HUD interface and voice interaction.",
     tags: ["React", "Three.js", "Voice"],
-    link: { label: "GitHub", href: "https://github.com/hassanrazamaree" },
+    link: null,
+    status: "In Development",
     accent: "cyan",
     glyph: "J",
   },
