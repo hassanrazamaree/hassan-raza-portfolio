@@ -110,29 +110,8 @@ export default function Hero() {
             <span className="ha-photo-shine" aria-hidden="true" />
           </div>
 
-          <div className="ha-float-card ha-float-card-top">
-            <span className="ha-float-icon" aria-hidden="true">✦</span>
-            <span>
-              <strong>AI Product Builder</strong>
-              <small>AI Chatbots • Automation</small>
-            </span>
-          </div>
 
-          <div className="ha-float-card ha-float-card-left">
-            <span className="ha-float-icon" aria-hidden="true">&lt;/&gt;</span>
-            <span>
-              <strong>Web &amp; Flutter Apps</strong>
-              <small>Business Websites • Mobile</small>
-            </span>
-          </div>
 
-          <div className="ha-float-card ha-float-card-bottom">
-            <span className="ha-float-icon" aria-hidden="true">◎</span>
-            <span>
-              <strong>Nawabshah, Pakistan</strong>
-              <small>BSIT Final Year — SBBU</small>
-            </span>
-          </div>
         </div>
       </div>
     </section>
